@@ -1,0 +1,559 @@
+﻿itens,tamanho,transacoes,suporte
+Escolaridade=Médio completo,1,1394318,0.6713729092996202
+"Faixa salarial=>1 a 1,5 SM",1,1371074,0.660180776727452
+Ocupação=Serviços e vendedores do comércio,1,647403,0.3117286268980979
+"Ocupação=Produção, obras e transporte",1,545370,0.262599093997735
+Setor=Comércio,1,479459,0.23086253187571745
+Ocupação=Serviços administrativos,1,406458,0.19571209004553122
+Setor=Ativ. administrativas,1,381249,0.18357379758245315
+"Faixa salarial=>1,5 a 2 SM",1,306776,0.14771457847011965
+Setor=Ind. de transformação,1,301324,0.14508940609086216
+Setor=Construção,1,211322,0.10175287555565828
+Faixa salarial=Até 1 SM,1,184732,0.0889496228842613
+Ocupação=Técnicos de nível médio,1,152467,0.07341382192741196
+Escolaridade=Até Fund. incompleto,1,150236,0.07233958135915748
+Escolaridade=Superior completo,1,149701,0.07208197548555095
+Escolaridade=Médio incompleto,1,141262,0.06801854377084922
+Escolaridade=Fund. completo,1,135104,0.0650534279396923
+Faixa salarial=>2 a 3 SM,1,133655,0.06435572530257856
+Setor=Alojamento e alimentação,1,130764,0.06296369057249174
+Setor=Transporte e armazenagem,1,127569,0.06142527792543971
+Setor=Saúde e serviços sociais,1,99400,0.04786172679717413
+Setor=Agropecuária,1,96274,0.04635653808522276
+Ocupação=Agropecuários e pesca,1,91977,0.04428750548917189
+Escolaridade=Superior incompleto,1,82388,0.039670341522792585
+Ocupação=Profissionais das ciências e artes,1,82186,0.03957307724901965
+Faixa salarial=Mais de 3 SM,1,80579,0.03879929661558848
+Setor=Ativ. profissionais e científicas,1,77319,0.037229586058659024
+Ocupação=Produção em processos contínuos,1,69100,0.03327208573123474
+Ocupação=Reparação e manutenção,1,43998,0.021185314442877943
+Setor=Educação,1,39584,0.019059945609047696
+Ocupação=Dirigentes e gerentes,1,37792,0.018197086309042303
+Setor=Informação e comunicação,1,35741,0.017209516875833004
+Setor=Outros serviços,1,32524,0.015660511090053234
+Escolaridade=Pós-graduação,1,23807,0.01146322062233727
+Setor=Financeiro e seguros,1,19075,0.00918473278326053
+"Setor=Artes, cultura e esporte",1,13888,0.006687159575041794
+"Setor=Água, esgoto e resíduos",1,12033,0.005793965377770587
+Setor=Imobiliárias,1,7550,0.0036353726088396853
+"Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",2,967972,0.4660846218442077
+"Ocupação=Serviços e vendedores do comércio E Faixa salarial=>1 a 1,5 SM",2,533255,0.25676564510288824
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo,2,478348,0.23032757836996634
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo",2,370102,0.17820644679162717
+"Setor=Comércio E Faixa salarial=>1 a 1,5 SM",2,362369,0.1744829585288249
+Escolaridade=Médio completo E Setor=Comércio,2,357704,0.17223673161223718
+"Ocupação=Produção, obras e transporte E Faixa salarial=>1 a 1,5 SM",2,325850,0.15689882974707436
+Ocupação=Serviços administrativos E Escolaridade=Médio completo,2,292536,0.14085792867543392
+"Ocupação=Serviços administrativos E Faixa salarial=>1 a 1,5 SM",2,292457,0.1408198896772752
+"Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",2,288005,0.1386762236038243
+Escolaridade=Médio completo E Setor=Ativ. administrativas,2,272703,0.131308214112372
+Ocupação=Serviços e vendedores do comércio E Setor=Comércio,2,230629,0.11104931780186593
+"Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",2,198523,0.09559007634763984
+"Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",2,197564,0.09512831180037133
+Escolaridade=Médio completo E Setor=Ind. de transformação,2,196147,0.09444601736504342
+"Ocupação=Produção, obras e transporte E Setor=Ind. de transformação",2,170269,0.0819855971833807
+Ocupação=Serviços e vendedores do comércio E Setor=Ativ. administrativas,2,168486,0.08112707144012758
+"Ocupação=Produção, obras e transporte E Setor=Construção",2,162755,0.07836755880155007
+"Ocupação=Produção, obras e transporte E Faixa salarial=>1,5 a 2 SM",2,138047,0.06647050099768106
+Escolaridade=Médio completo E Faixa salarial=Até 1 SM,2,137138,0.06603281176570289
+Escolaridade=Médio completo E Setor=Construção,2,127600,0.06144020462091972
+Ocupação=Serviços administrativos E Setor=Comércio,2,117326,0.056493208835062904
+Ocupação=Serviços e vendedores do comércio E Setor=Alojamento e alimentação,2,108527,0.0522564348502708
+"Escolaridade=Até Fund. incompleto E Faixa salarial=>1 a 1,5 SM",2,107223,0.05162855062749902
+Ocupação=Serviços administrativos E Setor=Ativ. administrativas,2,106729,0.05139068651243057
+"Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",2,106707,0.05138009337370282
+"Escolaridade=Médio incompleto E Faixa salarial=>1 a 1,5 SM",2,105785,0.05093614455974915
+"Setor=Construção E Faixa salarial=>1 a 1,5 SM",2,104441,0.05028900008474511
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo,2,101211,0.04873373471698986
+Escolaridade=Médio completo E Setor=Alojamento e alimentação,2,96477,0.0464542838653015
+"Escolaridade=Fund. completo E Faixa salarial=>1 a 1,5 SM",2,96232,0.046336314820378886
+Escolaridade=Médio completo E Setor=Transporte e armazenagem,2,91966,0.04428220891980801
+"Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",2,75716,0.03645773145045107
+Ocupação=Agropecuários e pesca E Setor=Agropecuária,2,73072,0.03518462877789848
+Ocupação=Serviços e vendedores do comércio E Faixa salarial=Até 1 SM,2,72778,0.03504306592399134
+Escolaridade=Médio completo E Faixa salarial=>2 a 3 SM,2,71598,0.03447488848313957
+"Ocupação=Técnicos de nível médio E Faixa salarial=>1 a 1,5 SM",2,67724,0.03260953305444488
+Escolaridade=Médio completo E Setor=Saúde e serviços sociais,2,67508,0.03250552769239066
+"Setor=Construção E Faixa salarial=>1,5 a 2 SM",2,64259,0.03094111370482508
+"Ocupação=Agropecuários e pesca E Faixa salarial=>1 a 1,5 SM",2,62174,0.029937173057218356
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto",2,60380,0.02907335074460135
+"Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",2,58910,0.028365536475065678
+"Ocupação=Produção, obras e transporte E Setor=Comércio",2,57349,0.027613905131701606
+"Ocupação=Produção, obras e transporte E Setor=Transporte e armazenagem",2,55654,0.02679775194335945
+"Ocupação=Produção, obras e transporte E Setor=Ativ. administrativas",2,53364,0.02569510250306238
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo",2,53223,0.02562721011394365
+"Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",2,52202,0.02513559217571513
+"Setor=Ind. de transformação E Faixa salarial=>1,5 a 2 SM",2,51681,0.024884727390389903
+Setor=Comércio E Faixa salarial=Até 1 SM,2,49742,0.023951086663430946
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto,2,49425,0.023798449164490258
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto",2,48700,0.02344935709278049
+Ocupação=Serviços administrativos E Faixa salarial=Até 1 SM,2,48220,0.02321823406599333
+"Ocupação=Produção em processos contínuos E Faixa salarial=>1 a 1,5 SM",2,48089,0.023155156739932667
+"Ocupação=Serviços administrativos E Faixa salarial=>1,5 a 2 SM",2,45832,0.022068397007727215
+"Escolaridade=Superior completo E Faixa salarial=>1 a 1,5 SM",2,45803,0.022054433324858822
+Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas,2,45777,0.022041914160907852
+"Ocupação=Produção, obras e transporte E Faixa salarial=>2 a 3 SM",2,45528,0.021922019090762013
+"Escolaridade=Superior incompleto E Faixa salarial=>1 a 1,5 SM",2,45275,0.02180019799539295
+Ocupação=Produção em processos contínuos E Escolaridade=Médio completo,2,44906,0.021622522168550318
+Ocupação=Profissionais das ciências e artes E Escolaridade=Superior completo,2,44780,0.02156185237401869
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo,2,44068,0.021219019884284405
+Escolaridade=Médio completo E Setor=Agropecuária,2,43939,0.021156905570835355
+"Setor=Comércio E Faixa salarial=>1,5 a 2 SM",2,43509,0.020949857859338526
+Ocupação=Serviços administrativos E Setor=Transporte e armazenagem,2,42133,0.02028730518254867
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto,2,41930,0.020189559402469935
+"Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",2,40833,0.019661346985000116
+Ocupação=Agropecuários e pesca E Escolaridade=Médio completo,2,40641,0.019568897774285252
+Ocupação=Serviços administrativos E Escolaridade=Superior completo,2,39738,0.01913409758014191
+Escolaridade=Superior completo E Faixa salarial=Mais de 3 SM,2,39455,0.018997831295598646
+Escolaridade=Médio incompleto E Setor=Comércio,2,36984,0.017808029213950586
+"Setor=Ativ. administrativas E Faixa salarial=>1,5 a 2 SM",2,35903,0.017287520897373673
+"Ocupação=Técnicos de nível médio E Faixa salarial=>1,5 a 2 SM",2,35054,0.016878722043743886
+Setor=Ativ. administrativas E Faixa salarial=Até 1 SM,2,34899,0.016804088566343866
+Ocupação=Produção em processos contínuos E Setor=Ind. de transformação,2,34626,0.01667263734485867
+"Ocupação=Serviços e vendedores do comércio E Faixa salarial=>1,5 a 2 SM",2,33224,0.015997565504117843
+Ocupação=Reparação e manutenção E Escolaridade=Médio completo,2,32657,0.01572455142872551
+Ocupação=Profissionais das ciências e artes E Faixa salarial=Mais de 3 SM,2,32097,0.015454907897473825
+Escolaridade=Até Fund. incompleto E Setor=Construção,2,31923,0.01537112580026348
+Ocupação=Serviços administrativos E Escolaridade=Superior incompleto,2,31850,0.0153359758399396
+Escolaridade=Superior completo E Faixa salarial=>2 a 3 SM,2,30795,0.014827986687313657
+Ocupação=Serviços administrativos E Setor=Saúde e serviços sociais,2,29561,0.014233807905948337
+"Setor=Transporte e armazenagem E Faixa salarial=>1,5 a 2 SM",2,29419,0.014165434010523802
+Ocupação=Técnicos de nível médio E Setor=Saúde e serviços sociais,2,28576,0.013759524194728855
+Ocupação=Serviços e vendedores do comércio E Setor=Ind. de transformação,2,28033,0.01349806627067588
+Escolaridade=Até Fund. incompleto E Setor=Ind. de transformação,2,28003,0.013483621081501683
+"Ocupação=Produção, obras e transporte E Faixa salarial=Até 1 SM",2,27920,0.013443656058119736
+"Escolaridade=Superior completo E Faixa salarial=>1,5 a 2 SM",2,27560,0.013270313788029368
+Ocupação=Agropecuários e pesca E Escolaridade=Até Fund. incompleto,2,27428,0.013206754955662899
+Escolaridade=Médio incompleto E Setor=Ind. de transformação,2,27031,0.013015596952257687
+Ocupação=Serviços administrativos E Setor=Ind. de transformação,2,26297,0.012662171323795657
+Escolaridade=Até Fund. incompleto E Setor=Agropecuária,2,26047,0.012541794747344012
+Ocupação=Técnicos de nível médio E Escolaridade=Superior completo,2,25907,0.01247438386453109
+Escolaridade=Fund. completo E Setor=Ativ. administrativas,2,25584,0.012318857327755565
+Escolaridade=Fund. completo E Setor=Construção,2,25558,0.012306338163804593
+Escolaridade=Superior completo E Setor=Comércio,2,24963,0.012019841911849677
+Ocupação=Serviços e vendedores do comércio E Setor=Saúde e serviços sociais,2,24876,0.011977950863244505
+Escolaridade=Superior completo E Setor=Ativ. administrativas,2,24824,0.011952912535342563
+Setor=Construção E Faixa salarial=>2 a 3 SM,2,24590,0.011840240059783822
+Ocupação=Profissionais das ciências e artes E Faixa salarial=>2 a 3 SM,2,23236,0.011188280521721713
+Setor=Ind. de transformação E Faixa salarial=>2 a 3 SM,2,23193,0.011167575750572029
+Ocupação=Técnicos de nível médio E Faixa salarial=>2 a 3 SM,2,22977,0.011063570388517808
+"Escolaridade=Até Fund. incompleto E Faixa salarial=>1,5 a 2 SM",2,22884,0.011018790302077796
+Escolaridade=Fund. completo E Setor=Ind. de transformação,2,22354,0.010763591960000308
+Ocupação=Serviços administrativos E Setor=Ativ. profissionais e científicas,2,21980,0.010583508601628646
+Ocupação=Técnicos de nível médio E Setor=Ativ. administrativas,2,21904,0.010546914122387346
+Escolaridade=Médio completo E Setor=Educação,2,21848,0.010519949769262179
+"Escolaridade=Fund. completo E Faixa salarial=>1,5 a 2 SM",2,21708,0.010452538886449257
+"Ocupação=Reparação e manutenção E Faixa salarial=>1 a 1,5 SM",2,21665,0.010431834115299575
+Escolaridade=Médio completo E Setor=Outros serviços,2,21054,0.010137633762451753
+Escolaridade=Até Fund. incompleto E Setor=Ativ. administrativas,2,20631,0.009933956595095569
+Escolaridade=Fund. completo E Setor=Comércio,2,20608,0.009922881950062018
+Escolaridade=Médio incompleto E Setor=Ativ. administrativas,2,20096,0.00967635072148905
+"Setor=Outros serviços E Faixa salarial=>1 a 1,5 SM",2,19548,0.009412485265907043
+Ocupação=Serviços administrativos E Escolaridade=Médio incompleto,2,19530,0.009403818152402524
+Escolaridade=Médio completo E Faixa salarial=Mais de 3 SM,2,19087,0.009190510858930209
+"Setor=Educação E Faixa salarial=>1 a 1,5 SM",2,18609,0.008960350844754663
+Ocupação=Produção em processos contínuos E Setor=Comércio,2,18540,0.008927126909654009
+Escolaridade=Até Fund. incompleto E Setor=Comércio,2,18398,0.008858753014229474
+Ocupação=Técnicos de nível médio E Setor=Comércio,2,18202,0.008764377778291385
+Escolaridade=Superior incompleto E Setor=Comércio,2,18138,0.008733561374719763
+Ocupação=Profissionais das ciências e artes E Escolaridade=Médio completo,2,17758,0.008550588978513263
+Escolaridade=Médio completo E Setor=Informação e comunicação,2,17585,0.008467288387608725
+Ocupação=Técnicos de nível médio E Setor=Ind. de transformação,2,17523,0.008437434996648716
+"Escolaridade=Médio incompleto E Faixa salarial=>1,5 a 2 SM",2,17018,0.008194274312216393
+"Escolaridade=Superior incompleto E Faixa salarial=>1,5 a 2 SM",2,16712,0.008046933382639579
+Escolaridade=Superior completo E Setor=Saúde e serviços sociais,2,16666,0.008024784092572476
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Superior completo,2,16516,0.00795255814670149
+Setor=Ind. de transformação E Faixa salarial=Até 1 SM,2,16371,0.007882739732359536
+Escolaridade=Médio incompleto E Setor=Construção,2,16361,0.00787792466930147
+Ocupação=Dirigentes e gerentes E Escolaridade=Médio completo,2,16118,0.00776091863699047
+Escolaridade=Superior completo E Setor=Ind. de transformação,2,15974,0.0076915817289543225
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Superior incompleto,2,15864,0.0076386160353155985
+"Ocupação=Produção, obras e transporte E Setor=Ativ. profissionais e científicas",2,15473,0.007450347069745226
+Setor=Saúde e serviços sociais E Faixa salarial=Até 1 SM,2,15401,0.007415678615727152
+"Setor=Agropecuária E Faixa salarial=>1,5 a 2 SM",2,15370,0.007400751920247147
+Setor=Comércio E Faixa salarial=>2 a 3 SM,2,15183,0.0073107102410613165
+Ocupação=Técnicos de nível médio E Escolaridade=Superior incompleto,2,15150,0.0072948205329697
+"Setor=Informação e comunicação E Faixa salarial=>1 a 1,5 SM",2,15037,0.007240410320413556
+Ocupação=Técnicos de nível médio E Setor=Educação,2,14986,0.007215853498817421
+Ocupação=Técnicos de nível médio E Faixa salarial=Mais de 3 SM,2,14531,0.006996768129675426
+Ocupação=Serviços e vendedores do comércio E Setor=Ativ. profissionais e científicas,2,14522,0.006992434572923167
+"Setor=Saúde e serviços sociais E Faixa salarial=>1,5 a 2 SM",2,14483,0.00697365582699671
+Setor=Agropecuária E Faixa salarial=Até 1 SM,2,14448,0.00695680310629348
+Escolaridade=Superior incompleto E Setor=Ativ. administrativas,2,14432,0.006949099005400574
+Ocupação=Serviços e vendedores do comércio E Setor=Transporte e armazenagem,2,14237,0.0068552052757682915
+Ocupação=Agropecuários e pesca E Faixa salarial=Até 1 SM,2,14130,0.0068036841010469876
+Ocupação=Serviços administrativos E Faixa salarial=>2 a 3 SM,2,14043,0.006761793052441815
+Escolaridade=Pós-graduação E Faixa salarial=Mais de 3 SM,2,13935,0.006709790371414704
+Ocupação=Dirigentes e gerentes E Faixa salarial=Mais de 3 SM,2,13929,0.006706901333579865
+Ocupação=Reparação e manutenção E Setor=Comércio,2,13917,0.006701123257910185
+Setor=Ativ. administrativas E Faixa salarial=>2 a 3 SM,2,13650,0.0065725610742598285
+Ocupação=Serviços e vendedores do comércio E Setor=Construção,2,13644,0.006569672036424989
+"Ocupação=Produção em processos contínuos E Faixa salarial=>1,5 a 2 SM",2,13586,0.006541744670688208
+"Setor=Ativ. profissionais e científicas E Faixa salarial=>1,5 a 2 SM",2,13579,0.006538374126547561
+Ocupação=Profissionais das ciências e artes E Setor=Saúde e serviços sociais,2,13418,0.006460851611312702
+Escolaridade=Superior completo E Setor=Ativ. profissionais e científicas,2,13292,0.006400181816781073
+Ocupação=Serviços e vendedores do comércio E Setor=Outros serviços,2,13117,0.006315918213264921
+Escolaridade=Fund. completo E Setor=Agropecuária,2,13036,0.0062769162024945875
+Ocupação=Dirigentes e gerentes E Escolaridade=Superior completo,2,12959,0.006239840216947481
+Escolaridade=Médio incompleto E Faixa salarial=Até 1 SM,2,12947,0.006234062141277802
+Ocupação=Agropecuários e pesca E Escolaridade=Fund. completo,2,12771,0.006149317031455844
+Setor=Transporte e armazenagem E Faixa salarial=>2 a 3 SM,2,12595,0.006064571921633886
+Ocupação=Serviços administrativos E Escolaridade=Fund. completo,2,12581,0.006057830833352594
+"Ocupação=Profissionais das ciências e artes E Faixa salarial=>1,5 a 2 SM",2,12546,0.006040978112649364
+Setor=Ind. de transformação E Faixa salarial=Mais de 3 SM,2,12515,0.006026051417169359
+Escolaridade=Até Fund. incompleto E Faixa salarial=Até 1 SM,2,12314,0.005929268649702236
+Ocupação=Técnicos de nível médio E Faixa salarial=Até 1 SM,2,12181,0.0058652283110299614
+Ocupação=Dirigentes e gerentes E Setor=Comércio,2,12106,0.0058291153380944675
+Setor=Saúde e serviços sociais E Faixa salarial=>2 a 3 SM,2,11911,0.005735221608462185
+"Ocupação=Profissionais das ciências e artes E Faixa salarial=>1 a 1,5 SM",2,11857,0.005709220267948629
+Escolaridade=Médio incompleto E Setor=Alojamento e alimentação,2,11560,0.005566212895124075
+Ocupação=Serviços administrativos E Setor=Alojamento e alimentação,2,11359,0.005469430127656952
+"Ocupação=Agropecuários e pesca E Faixa salarial=>1,5 a 2 SM",2,11327,0.005454021925871141
+Setor=Alojamento e alimentação E Faixa salarial=Até 1 SM,2,11266,0.00542465004121694
+Ocupação=Técnicos de nível médio E Setor=Ativ. profissionais e científicas,2,11171,0.005378906942165315
+Ocupação=Profissionais das ciências e artes E Escolaridade=Pós-graduação,2,10983,0.0052883837566736775
+Escolaridade=Médio incompleto E Setor=Agropecuária,2,10558,0.005083743576705881
+Ocupação=Serviços administrativos E Setor=Construção,2,10495,0.0050534086794400655
+"Ocupação=Produção, obras e transporte E Setor=Agropecuária",2,10394,0.005004776542553602
+Ocupação=Técnicos de nível médio E Setor=Construção,2,10256,0.004938328672352293
+Ocupação=Agropecuários e pesca E Escolaridade=Médio incompleto,2,9916,0.0047746165283780555
+Ocupação=Profissionais das ciências e artes E Setor=Ativ. administrativas,2,9808,0.004722613847350945
+"Setor=Alojamento e alimentação E Faixa salarial=>1,5 a 2 SM",2,9492,0.004570457854716065
+Escolaridade=Fund. completo E Faixa salarial=Até 1 SM,2,9471,0.004560346222294127
+Escolaridade=Fund. completo E Setor=Transporte e armazenagem,2,9459,0.004554568146624448
+Setor=Construção E Faixa salarial=Mais de 3 SM,2,9341,0.004497750402539272
+"Ocupação=Reparação e manutenção E Faixa salarial=>1,5 a 2 SM",2,9340,0.0044972688962334655
+Escolaridade=Superior completo E Setor=Informação e comunicação,2,9312,0.004483786719670881
+Escolaridade=Superior incompleto E Setor=Ind. de transformação,2,9220,0.004439488139536676
+Ocupação=Profissionais das ciências e artes E Setor=Comércio,2,9154,0.004407708723353441
+"Setor=Educação E Faixa salarial=>1,5 a 2 SM",2,9133,0.004397597090931503
+Escolaridade=Superior incompleto E Faixa salarial=>2 a 3 SM,2,9048,0.004356669054937944
+Ocupação=Profissionais das ciências e artes E Setor=Informação e comunicação,2,8802,0.004238218503709525
+Setor=Ativ. administrativas E Faixa salarial=Mais de 3 SM,2,8792,0.004233403440651459
+"Escolaridade=Médio completo E Setor=Artes, cultura e esporte",2,8697,0.004187660341599834
+Setor=Construção E Faixa salarial=Até 1 SM,2,8691,0.004184771303764994
+Setor=Comércio E Faixa salarial=Mais de 3 SM,2,8656,0.004167918583061763
+Ocupação=Produção em processos contínuos E Escolaridade=Até Fund. incompleto,2,8633,0.004156843938028213
+Escolaridade=Superior completo E Setor=Educação,2,8513,0.004099063181331423
+Ocupação=Reparação e manutenção E Setor=Ind. de transformação,2,8438,0.004062950208395929
+"Setor=Água, esgoto e resíduos E Faixa salarial=>1 a 1,5 SM",2,8419,0.004053801588585604
+Ocupação=Serviços e vendedores do comércio E Setor=Educação,2,8319,0.004005650958004946
+Setor=Ativ. profissionais e científicas E Faixa salarial=>2 a 3 SM,2,8231,0.003963278403093967
+Ocupação=Reparação e manutenção E Setor=Construção,2,8223,0.003959426352647514
+Ocupação=Profissionais das ciências e artes E Setor=Ativ. profissionais e científicas,2,8083,0.003892015469834593
+Escolaridade=Fund. completo E Setor=Alojamento e alimentação,2,8044,0.0038732367239081365
+"Ocupação=Produção, obras e transporte E Faixa salarial=Mais de 3 SM",2,8025,0.0038640881040978114
+"Ocupação=Dirigentes e gerentes E Faixa salarial=>1 a 1,5 SM",2,7972,0.0038385682698900627
+Ocupação=Técnicos de nível médio E Setor=Informação e comunicação,2,7966,0.003835679232055223
+Escolaridade=Médio incompleto E Setor=Transporte e armazenagem,2,7896,0.0038019737906487623
+Escolaridade=Superior incompleto E Setor=Ativ. profissionais e científicas,2,7834,0.003772120399688754
+"Ocupação=Dirigentes e gerentes E Faixa salarial=>1,5 a 2 SM",2,7812,0.0037615272609610095
+Setor=Informação e comunicação E Faixa salarial=Mais de 3 SM,2,7796,0.003753823160068104
+Ocupação=Reparação e manutenção E Faixa salarial=>2 a 3 SM,2,7725,0.003719636212355837
+Ocupação=Profissionais das ciências e artes E Escolaridade=Superior incompleto,2,7650,0.0036835232394203435
+Ocupação=Serviços administrativos E Setor=Informação e comunicação,2,7548,0.003634409596228072
+Ocupação=Serviços administrativos E Setor=Outros serviços,2,7538,0.0036295945331700063
+Setor=Ativ. profissionais e científicas E Faixa salarial=Até 1 SM,2,7493,0.0036079267494087104
+Escolaridade=Até Fund. incompleto E Setor=Alojamento e alimentação,2,7454,0.0035891480034822535
+Ocupação=Serviços administrativos E Setor=Educação,2,7285,0.0035077734378009414
+Setor=Ativ. profissionais e científicas E Faixa salarial=Mais de 3 SM,2,7183,0.0034586597946086703
+Ocupação=Dirigentes e gerentes E Faixa salarial=>2 a 3 SM,2,7145,0.00344036255498802
+"Escolaridade=Médio completo E Setor=Água, esgoto e resíduos",2,7061,0.0033999160253002673
+Ocupação=Agropecuários e pesca E Setor=Ind. de transformação,2,6990,0.0033657290775880003
+"Setor=Artes, cultura e esporte E Faixa salarial=>1 a 1,5 SM",2,6964,0.003353209913637029
+Ocupação=Profissionais das ciências e artes E Setor=Educação,2,6916,0.003330097610958313
+Escolaridade=Superior completo E Setor=Transporte e armazenagem,2,6899,0.0033219120037596014
+Ocupação=Técnicos de nível médio E Setor=Transporte e armazenagem,2,6723,0.003237166893937643
+Escolaridade=Até Fund. incompleto E Setor=Transporte e armazenagem,2,6718,0.0032347593624086103
+Ocupação=Serviços administrativos E Escolaridade=Até Fund. incompleto,2,6702,0.003227055261515705
+Escolaridade=Até Fund. incompleto E Faixa salarial=>2 a 3 SM,2,6665,0.003209239528200861
+Escolaridade=Superior completo E Setor=Financeiro e seguros,2,6662,0.0032077950092834415
+Setor=Transporte e armazenagem E Faixa salarial=Até 1 SM,2,6576,0.003166385466984076
+Escolaridade=Médio completo E Setor=Financeiro e seguros,2,6557,0.0031572368471737508
+Escolaridade=Fund. completo E Faixa salarial=>2 a 3 SM,2,6519,0.0031389396075531006
+Ocupação=Produção em processos contínuos E Escolaridade=Médio incompleto,2,6479,0.003119679355320837
+"Ocupação=Produção, obras e transporte E Escolaridade=Superior completo",2,6475,0.003117753330097611
+Ocupação=Produção em processos contínuos E Setor=Ativ. administrativas,2,6452,0.0031066786850640596
+Escolaridade=Superior incompleto E Faixa salarial=Até 1 SM,2,6401,0.003082121863467924
+Ocupação=Produção em processos contínuos E Escolaridade=Fund. completo,2,6345,0.0030551575103427557
+Ocupação=Serviços administrativos E Setor=Financeiro e seguros,2,6270,0.0030190445374072617
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,393762,0.18959888598701088
+"Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,277514,0.13362474094960747
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,219640,0.10575804500735742
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,219500,0.10569063412454449
+"Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,212134,0.10214385867597323
+"Ocupação=Serviços e vendedores do comércio E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,190239,0.09160127811033814
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Comércio,3,178047,0.08573075322994429
+"Ocupação=Serviços e vendedores do comércio E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,146032,0.07031532884954661
+"Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,129483,0.06234688099475351
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ativ. administrativas,3,120330,0.05793965377770587
+"Ocupação=Produção, obras e transporte E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,119829,0.057698419118496776
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ind. de transformação",3,117624,0.05663669771419327
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Construção",3,96396,0.046415281854531164
+"Ocupação=Serviços administrativos E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,95504,0.045985778229751695
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",3,93731,0.04513206754955663
+"Ocupação=Serviços e vendedores do comércio E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",3,92253,0.044420401229574503
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Comércio,3,89865,0.04327056417130839
+"Ocupação=Produção, obras e transporte E Setor=Construção E Faixa salarial=>1 a 1,5 SM",3,80962,0.0389837135307124
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Alojamento e alimentação,3,80421,0.03872321861927104
+"Escolaridade=Médio completo E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",3,79686,0.0383693114845032
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ativ. administrativas,3,79106,0.03809003782713538
+"Ocupação=Serviços administrativos E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,75680,0.036440397223442035
+"Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>1 a 1,5 SM",3,62395,0.030043585950801612
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Faixa salarial=Até 1 SM,3,56569,0.02723833021317247
+"Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",3,56344,0.027129991294365993
+"Ocupação=Produção, obras e transporte E Setor=Construção E Faixa salarial=>1,5 a 2 SM",3,54253,0.02612316160892443
+"Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,50541,0.024335810201770402
+"Ocupação=Agropecuários e pesca E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",3,48033,0.023128192386807498
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Faixa salarial=>1 a 1,5 SM",3,42509,0.020468351553531945
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Comércio",3,42053,0.020248784678084143
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Transporte e armazenagem",3,41565,0.020013809600850533
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ativ. administrativas",3,41317,0.0198943960370105
+"Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",3,40012,0.019266030307932912
+Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=Até 1 SM,3,39857,0.019191396830532892
+"Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>1,5 a 2 SM",3,38626,0.01859866256808499
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Faixa salarial=Até 1 SM,3,38538,0.018556290013174014
+"Ocupação=Produção, obras e transporte E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,37885,0.018241866395482316
+"Ocupação=Produção, obras e transporte E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,37784,0.018193234258595852
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo E Faixa salarial=>1 a 1,5 SM",3,37159,0.017892292817466737
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto E Faixa salarial=>1 a 1,5 SM",3,36135,0.0173992303603208
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Faixa salarial=>1 a 1,5 SM",3,36016,0.017341931109929817
+"Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1,5 a 2 SM",3,35781,0.01722877712806527
+"Ocupação=Serviços administrativos E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",3,34791,0.016752085885316754
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Faixa salarial=>2 a 3 SM",3,32241,0.015524244805509973
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto E Faixa salarial=>1 a 1,5 SM",3,31673,0.015250749223811835
+Ocupação=Agropecuários e pesca E Escolaridade=Médio completo E Setor=Agropecuária,3,31395,0.015116890470797605
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Faixa salarial=>1 a 1,5 SM",3,31119,0.01498399473039499
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Transporte e armazenagem,3,31118,0.014983513224089183
+"Ocupação=Produção em processos contínuos E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,30713,0.014788503170237518
+"Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",3,30494,0.014683053289265877
+"Escolaridade=Médio incompleto E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,30128,0.014506821981340668
+Ocupação=Serviços e vendedores do comércio E Setor=Comércio E Faixa salarial=Até 1 SM,3,29016,0.01397138696928375
+"Ocupação=Produção, obras e transporte E Setor=Ind. de transformação E Faixa salarial=>1,5 a 2 SM",3,28813,0.013873641189205014
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Setor=Construção",3,28594,0.013768191308233372
+"Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",3,28293,0.013623257910185592
+Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=Até 1 SM,3,27184,0.013089267417046094
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",3,27100,0.01304882088735834
+"Ocupação=Agropecuários e pesca E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,25735,0.012391564779932357
+"Ocupação=Produção em processos contínuos E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,25424,0.012241816318826511
+"Escolaridade=Médio completo E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",3,25244,0.012155145183781326
+"Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1,5 a 2 SM",3,24558,0.011824831857998012
+"Ocupação=Produção, obras e transporte E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",3,24301,0.01170108473740572
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",3,23593,0.011360178272894662
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Saúde e serviços sociais,3,23505,0.011317805717983683
+"Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",3,22982,0.01106597792004684
+Ocupação=Agropecuários e pesca E Escolaridade=Até Fund. incompleto E Setor=Agropecuária,3,22325,0.010749628277131917
+"Escolaridade=Até Fund. incompleto E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,22249,0.010713033797890617
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Setor=Construção",3,22242,0.010709663253749972
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Saúde e serviços sociais,3,21988,0.0105873606520751
+"Ocupação=Serviços e vendedores do comércio E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,21772,0.010483355290020879
+"Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>1,5 a 2 SM",3,21545,0.010374053358602784
+"Escolaridade=Fund. completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,21530,0.010366830764015686
+"Ocupação=Produção, obras e transporte E Setor=Transporte e armazenagem E Faixa salarial=>1,5 a 2 SM",3,21078,0.010149189913791112
+"Escolaridade=Médio incompleto E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,20771,0.010001367477908491
+Ocupação=Profissionais das ciências e artes E Escolaridade=Superior completo E Faixa salarial=Mais de 3 SM,3,20430,0.009837173827628446
+"Ocupação=Agropecuários e pesca E Escolaridade=Até Fund. incompleto E Faixa salarial=>1 a 1,5 SM",3,20211,0.009731723946656806
+Ocupação=Produção em processos contínuos E Escolaridade=Médio completo E Setor=Ind. de transformação,3,20208,0.009730279427739385
+"Ocupação=Serviços administrativos E Escolaridade=Superior completo E Faixa salarial=>1 a 1,5 SM",3,19783,0.009525639247771589
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ind. de transformação,3,19783,0.009525639247771589
+"Ocupação=Serviços administrativos E Escolaridade=Superior incompleto E Faixa salarial=>1 a 1,5 SM",3,19571,0.009423559910940594
+"Ocupação=Serviços administrativos E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",3,19476,0.009377816811888968
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Faixa salarial=Até 1 SM",3,19009,0.009152953367077296
+Ocupação=Serviços administrativos E Setor=Ativ. administrativas E Faixa salarial=Até 1 SM,3,18590,0.008951202224944338
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Setor=Comércio,3,18383,0.008851530419642376
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Saúde e serviços sociais,3,18310,0.008816380459318495
+"Escolaridade=Até Fund. incompleto E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",3,17752,0.008547699940678423
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto E Setor=Ind. de transformação",3,17690,0.008517846549718416
+"Escolaridade=Até Fund. incompleto E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,17686,0.008515920524495188
+"Ocupação=Produção, obras e transporte E Setor=Construção E Faixa salarial=>2 a 3 SM",3,17528,0.00843984252817775
+"Ocupação=Serviços e vendedores do comércio E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",3,17523,0.008437434996648716
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ind. de transformação,3,17454,0.008404211061548062
+"Escolaridade=Até Fund. incompleto E Setor=Construção E Faixa salarial=>1 a 1,5 SM",3,17441,0.008397951479572577
+"Escolaridade=Médio incompleto E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,16957,0.008164902427562192
+"Escolaridade=Fund. completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,16731,0.008056082002449904
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo E Setor=Ativ. administrativas,3,16627,0.00800600534664602
+"Ocupação=Serviços administrativos E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",3,16218,0.0078090692675711285
+"Escolaridade=Fund. completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,16156,0.00777921587661112
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Faixa salarial=>1,5 a 2 SM",3,16119,0.007761400143296277
+"Ocupação=Serviços administrativos E Escolaridade=Médio incompleto E Faixa salarial=>1 a 1,5 SM",3,16010,0.007708915955963359
+Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>2 a 3 SM,3,15890,0.007651135199266569
+"Ocupação=Reparação e manutenção E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,15725,0.007571686658808484
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Setor=Ind. de transformação",3,15261,0.0073482677329142305
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Ativ. administrativas,3,15106,0.00727363425551421
+Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>2 a 3 SM,3,14905,0.007176851488047088
+"Escolaridade=Até Fund. incompleto E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,14708,0.007081994745803191
+Ocupação=Profissionais das ciências e artes E Escolaridade=Superior completo E Faixa salarial=>2 a 3 SM,3,14662,0.007059845455736088
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Faixa salarial=>1,5 a 2 SM",3,14660,0.007058882443124475
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto E Setor=Ativ. administrativas,3,14335,0.006902392893737336
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Setor=Ind. de transformação",3,14289,0.006880243603670234
+"Escolaridade=Médio completo E Setor=Outros serviços E Faixa salarial=>1 a 1,5 SM",3,14171,0.006823425859585057
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto E Setor=Construção",3,14035,0.006757941001995362
+"Ocupação=Técnicos de nível médio E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,13298,0.006403070854615912
+"Escolaridade=Fund. completo E Setor=Construção E Faixa salarial=>1 a 1,5 SM",3,13280,0.0063944037411113935
+Ocupação=Produção em processos contínuos E Escolaridade=Médio completo E Setor=Comércio,3,13228,0.006369365413209451
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Faixa salarial=>2 a 3 SM,3,13033,0.006275471683577168
+"Ocupação=Serviços administrativos E Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",3,12830,0.0061777259034984325
+"Ocupação=Produção em processos contínuos E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,12781,0.006154132094513909
+"Ocupação=Técnicos de nível médio E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",3,12653,0.0060924992873706675
+"Escolaridade=Superior incompleto E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,12484,0.0060111247216893555
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Comércio,3,12402,0.005971641204613216
+Ocupação=Agropecuários e pesca E Setor=Agropecuária E Faixa salarial=Até 1 SM,3,12364,0.005953343964992566
+Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=Até 1 SM,3,12247,0.005897007727213195
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Superior incompleto E Faixa salarial=>1 a 1,5 SM",3,12229,0.005888340613708677
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas,3,12070,0.005811781111085431
+"Escolaridade=Médio completo E Setor=Educação E Faixa salarial=>1 a 1,5 SM",3,11965,0.00576122294897574
+Ocupação=Serviços e vendedores do comércio E Setor=Ativ. administrativas E Faixa salarial=Até 1 SM,3,11915,0.005737147633685411
+Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=Até 1 SM,3,11722,0.00564421691666474
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas,3,11576,0.00557391699601698
+"Ocupação=Serviços e vendedores do comércio E Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",3,11330,0.005455466444788561
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Setor=Ativ. administrativas,3,11079,0.005334608362031109
+Ocupação=Reparação e manutenção E Escolaridade=Médio completo E Setor=Comércio,3,10888,0.005242640657622052
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas",3,10839,0.00521904684863753
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Superior completo E Faixa salarial=>1 a 1,5 SM",3,10831,0.005215194798191077
+"Escolaridade=Superior completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,10784,0.005192564001818168
+"Ocupação=Serviços administrativos E Escolaridade=Fund. completo E Faixa salarial=>1 a 1,5 SM",3,10773,0.005187267432454295
+Ocupação=Serviços administrativos E Escolaridade=Superior completo E Setor=Ativ. administrativas,3,10772,0.005186785926148489
+"Ocupação=Serviços e vendedores do comércio E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",3,10769,0.005185341407231069
+"Ocupação=Produção, obras e transporte E Setor=Ativ. administrativas E Faixa salarial=>1,5 a 2 SM",3,10759,0.005180526344173003
+"Ocupação=Técnicos de nível médio E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,10740,0.005171377724362678
+"Ocupação=Produção, obras e transporte E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",3,10693,0.005148746927989769
+"Escolaridade=Superior completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,10628,0.005117449018112341
+"Escolaridade=Médio completo E Setor=Informação e comunicação E Faixa salarial=>1 a 1,5 SM",3,10547,0.005078447007342008
+"Ocupação=Serviços e vendedores do comércio E Setor=Construção E Faixa salarial=>1 a 1,5 SM",3,10483,0.005047630603770387
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto E Faixa salarial=>1,5 a 2 SM",3,10433,0.005023555288480058
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Transporte e armazenagem,3,10402,0.005008628593000054
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Setor=Alojamento e alimentação,3,10396,0.0050057395551652145
+Ocupação=Agropecuários e pesca E Escolaridade=Fund. completo E Setor=Agropecuária,3,10395,0.005005258048859408
+"Ocupação=Serviços e vendedores do comércio E Setor=Outros serviços E Faixa salarial=>1 a 1,5 SM",3,10085,0.0048559910940593675
+"Ocupação=Produção, obras e transporte E Setor=Ind. de transformação E Faixa salarial=>2 a 3 SM",3,10012,0.004820841133735487
+"Escolaridade=Até Fund. incompleto E Setor=Construção E Faixa salarial=>1,5 a 2 SM",3,9999,0.0048145815517600015
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo E Setor=Comércio,3,9923,0.004777987072518702
+Ocupação=Serviços administrativos E Setor=Comércio E Faixa salarial=Até 1 SM,3,9918,0.004775579540989669
+"Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=>1,5 a 2 SM",3,9854,0.004744763137418047
+Ocupação=Serviços e vendedores do comércio E Setor=Alojamento e alimentação E Faixa salarial=Até 1 SM,3,9833,0.0047346515049961095
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Ind. de transformação,3,9819,0.004727910416714817
+"Escolaridade=Médio incompleto E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",3,9716,0.00467831526721674
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Faixa salarial=Até 1 SM,3,9696,0.0046686851411006074
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Outros serviços,3,9632,0.0046378687375289865
+"Ocupação=Produção, obras e transporte E Setor=Ind. de transformação E Faixa salarial=Até 1 SM",3,9431,0.0045410859700618636
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Educação,3,9415,0.0045333818691689586
+"Ocupação=Serviços administrativos E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",3,9392,0.004522307224135407
+"Ocupação=Produção em processos contínuos E Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",3,9261,0.004459229898074745
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto E Setor=Comércio,3,9226,0.004442377177371515
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Construção,3,9195,0.0044274504818915105
+"Ocupação=Agropecuários e pesca E Escolaridade=Fund. completo E Faixa salarial=>1 a 1,5 SM",3,9123,0.004392782027873437
+"Ocupação=Serviços administrativos E Escolaridade=Superior completo E Faixa salarial=>1,5 a 2 SM",3,9119,0.004390856002650211
+"Escolaridade=Médio incompleto E Setor=Construção E Faixa salarial=>1 a 1,5 SM",3,9089,0.004376410813476013
+"Ocupação=Serviços e vendedores do comércio E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",3,8959,0.0043138149937211575
+"Ocupação=Agropecuários e pesca E Setor=Agropecuária E Faixa salarial=>1,5 a 2 SM",3,8949,0.004308999930663092
+"Ocupação=Serviços administrativos E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",3,8939,0.004304184867605026
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Alojamento e alimentação,3,8885,0.004278183527091471
+Ocupação=Profissionais das ciências e artes E Escolaridade=Superior completo E Setor=Saúde e serviços sociais,3,8729,0.0042030685433856445
+"Escolaridade=Fund. completo E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",3,8630,0.004155399419110793
+"Ocupação=Serviços e vendedores do comércio E Setor=Ativ. administrativas E Faixa salarial=>1,5 a 2 SM",3,8604,0.004142880255159822
+"Escolaridade=Superior incompleto E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",3,8532,0.004108211801141748
+Escolaridade=Médio completo E Setor=Alojamento e alimentação E Faixa salarial=Até 1 SM,3,8468,0.004077395397570126
+Ocupação=Serviços administrativos E Escolaridade=Médio incompleto E Setor=Comércio,3,8467,0.00407691389126432
+Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>2 a 3 SM,3,8412,0.004050431044444958
+"Escolaridade=Fund. completo E Setor=Construção E Faixa salarial=>1,5 a 2 SM",3,8409,0.004048986525527538
+"Ocupação=Produção, obras e transporte E Setor=Transporte e armazenagem E Faixa salarial=>2 a 3 SM",3,8389,0.004039356399411407
+"Ocupação=Reparação e manutenção E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",3,8335,0.004013355058897852
+Ocupação=Agropecuários e pesca E Escolaridade=Médio incompleto E Setor=Agropecuária,3,8191,0.003944018150861704
+"Ocupação=Serviços administrativos E Setor=Ativ. administrativas E Faixa salarial=>1,5 a 2 SM",3,8177,0.003937277062580412
+"Ocupação=Produção, obras e transporte E Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",3,8108,0.0039040531274797574
+"Escolaridade=Médio completo E Setor=Agropecuária E Faixa salarial=>1,5 a 2 SM",3,8028,0.003865532623015231
+Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>2 a 3 SM,3,7899,0.003803418309566182
+"Ocupação=Técnicos de nível médio E Setor=Saúde e serviços sociais E Faixa salarial=>1,5 a 2 SM",3,7713,0.003713858136686158
+Ocupação=Dirigentes e gerentes E Escolaridade=Superior completo E Faixa salarial=Mais de 3 SM,3,7604,0.003661373949353241
+Ocupação=Profissionais das ciências e artes E Escolaridade=Pós-graduação E Faixa salarial=Mais de 3 SM,3,7572,0.00364596574756743
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Superior incompleto E Setor=Comércio,3,7513,0.003617556875524842
+Ocupação=Serviços administrativos E Escolaridade=Superior incompleto E Setor=Ativ. administrativas,3,7364,0.0035458124359596613
+"Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas E Faixa salarial=>1,5 a 2 SM",3,7305,0.003517403563917073
+Ocupação=Dirigentes e gerentes E Escolaridade=Médio completo E Setor=Comércio,3,7267,0.003499106324296423
+"Ocupação=Reparação e manutenção E Escolaridade=Médio completo E Faixa salarial=>1,5 a 2 SM",3,7256,0.0034938097549325506
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo E Setor=Alojamento e alimentação,3,7248,0.003489957704486098
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Construção,3,7163,0.0034490296684925384
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Superior completo E Setor=Comércio,3,7032,0.0033859523424318765
+Escolaridade=Médio completo E Setor=Agropecuária E Faixa salarial=Até 1 SM,3,6942,0.0033426167749092844
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto E Setor=Alojamento e alimentação,3,6921,0.003332505142487346
+Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>2 a 3 SM,3,6834,0.0032906140938821736
+"Escolaridade=Fund. completo E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",3,6763,0.003256427146169906
+"Escolaridade=Médio completo E Setor=Alojamento e alimentação E Faixa salarial=>1,5 a 2 SM",3,6753,0.0032516120831118404
+Ocupação=Agropecuários e pesca E Escolaridade=Médio completo E Faixa salarial=Até 1 SM,3,6716,0.003233796349796997
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Construção,3,6679,0.0032159806164821533
+Ocupação=Reparação e manutenção E Escolaridade=Médio completo E Setor=Ind. de transformação,3,6595,0.0031755340867944005
+"Ocupação=Produção em processos contínuos E Escolaridade=Até Fund. incompleto E Faixa salarial=>1 a 1,5 SM",3,6586,0.0031712005300421416
+"Ocupação=Profissionais das ciências e artes E Escolaridade=Médio completo E Faixa salarial=>1 a 1,5 SM",3,6538,0.0031480882273634257
+"Ocupação=Agropecuários e pesca E Escolaridade=Médio incompleto E Faixa salarial=>1 a 1,5 SM",3,6511,0.003135087557106648
+"Ocupação=Técnicos de nível médio E Escolaridade=Superior completo E Faixa salarial=>1 a 1,5 SM",3,6468,0.003114382785956965
+Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas,3,6426,0.0030941595211130884
+"Escolaridade=Médio incompleto E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",3,6420,0.003091270483278249
+Ocupação=Serviços administrativos E Escolaridade=Superior completo E Setor=Comércio,3,6393,0.003078269813021471
+Ocupação=Técnicos de nível médio E Escolaridade=Superior completo E Faixa salarial=Mais de 3 SM,3,6368,0.0030662321553763068
+"Ocupação=Serviços administrativos E Setor=Ind. de transformação E Faixa salarial=>1,5 a 2 SM",3,6357,0.0030609355860124346
+"Ocupação=Serviços administrativos E Escolaridade=Superior incompleto E Faixa salarial=>1,5 a 2 SM",3,6348,0.0030566020292601753
+"Ocupação=Técnicos de nível médio E Setor=Educação E Faixa salarial=>1,5 a 2 SM",3,6299,0.0030330082202756526
+"Escolaridade=Até Fund. incompleto E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",3,6261,0.003014710980655003
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,146531,0.0705556004961441
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,104022,0.050087248942612156
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,80702,0.03885852189120269
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,74351,0.03580047534302509
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",4,68405,0.032937438848699166
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,57459,0.027666870825340327
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>1 a 1,5 SM",4,46473,0.022377042549749232
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>1,5 a 2 SM",4,32089,0.015451055847027372
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,29536,0.014221770248303171
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,27805,0.01338828283295198
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",4,26275,0.012651578185067913
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=Até 1 SM,4,23929,0.011521964391645673
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1,5 a 2 SM",4,20849,0.010038924969761404
+"Ocupação=Agropecuários e pesca E Escolaridade=Médio completo E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",4,19230,0.00925936626066055
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",4,18038,0.008685410744139106
+"Ocupação=Agropecuários e pesca E Escolaridade=Até Fund. incompleto E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",4,15984,0.007696396792012388
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,15963,0.00768628515959045
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>1,5 a 2 SM",4,15951,0.007680507083920771
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,15544,0.007484534017457492
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Setor=Construção E Faixa salarial=>1 a 1,5 SM",4,15249,0.007342489657244551
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=Até 1 SM,4,15073,0.007257744547422593
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",4,15029,0.007236558269967103
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,14510,0.006986656497253488
+"Ocupação=Produção em processos contínuos E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,14063,0.006771423178557947
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,13598,0.006547522746357886
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,13063,0.0062899168727513655
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",4,12811,0.0061685772836881075
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,11600,0.005585473147356338
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,11540,0.005556582769007943
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>2 a 3 SM",4,11472,0.005523840340213095
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Setor=Construção E Faixa salarial=>1 a 1,5 SM",4,11166,0.005376499410636282
+"Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=>1 a 1,5 SM",4,10576,0.005092410690210399
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Setor=Ind. de transformação E Faixa salarial=>1 a 1,5 SM",4,10465,0.005038963490265868
+"Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,10366,0.004991294365991017
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Setor=Ativ. administrativas E Faixa salarial=>1 a 1,5 SM",4,9990,0.004810247995007743
+"Ocupação=Produção, obras e transporte E Escolaridade=Até Fund. incompleto E Setor=Construção E Faixa salarial=>1,5 a 2 SM",4,9433,0.004542048982673477
+"Ocupação=Produção em processos contínuos E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,9175,0.004417820355775379
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",4,9119,0.004390856002650211
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio incompleto E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",4,8905,0.004287813653207602
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=Até 1 SM,4,8885,0.004278183527091471
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Fund. completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,8471,0.004078839916487546
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ativ. administrativas E Faixa salarial=>1,5 a 2 SM",4,8307,0.003999872882335267
+Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=Até 1 SM,4,8240,0.003967611959846226
+"Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,8195,0.00394594417608493
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Até Fund. incompleto E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,8160,0.003929091455381699
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",4,8159,0.003928609949075893
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>1 a 1,5 SM",4,7915,0.0038111224104590874
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Ativ. profissionais e científicas E Faixa salarial=>1 a 1,5 SM",4,7887,0.003797640233896503
+"Ocupação=Produção, obras e transporte E Escolaridade=Fund. completo E Setor=Construção E Faixa salarial=>1,5 a 2 SM",4,7810,0.0037605642483493963
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=>2 a 3 SM",4,7628,0.003672930100692599
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio incompleto E Setor=Construção E Faixa salarial=>1 a 1,5 SM",4,7515,0.003618519888136455
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Outros serviços E Faixa salarial=>1 a 1,5 SM",4,7476,0.003599741142209998
+"Ocupação=Serviços administrativos E Escolaridade=Médio incompleto E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,7433,0.0035790363710603156
+Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Alojamento e alimentação E Faixa salarial=Até 1 SM,4,7302,0.0035159590449996532
+"Ocupação=Agropecuários e pesca E Escolaridade=Fund. completo E Setor=Agropecuária E Faixa salarial=>1 a 1,5 SM",4,7266,0.0034986248179906163
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Alojamento e alimentação E Faixa salarial=>1 a 1,5 SM",4,7150,0.003442770086517053
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Construção E Faixa salarial=>1 a 1,5 SM",4,7054,0.003396545481159621
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Ind. de transformação E Faixa salarial=Até 1 SM",4,6791,0.0032699093227324906
+"Ocupação=Reparação e manutenção E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1 a 1,5 SM",4,6534,0.003146162202140199
+"Ocupação=Serviços e vendedores do comércio E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",4,6443,0.0031023451283118003
+"Ocupação=Técnicos de nível médio E Escolaridade=Médio completo E Setor=Saúde e serviços sociais E Faixa salarial=>1,5 a 2 SM",4,6315,0.003040712321168558
+"Ocupação=Produção, obras e transporte E Escolaridade=Médio completo E Setor=Transporte e armazenagem E Faixa salarial=>2 a 3 SM",4,6280,0.003023859600465328
+"Ocupação=Serviços administrativos E Escolaridade=Médio completo E Setor=Comércio E Faixa salarial=>1,5 a 2 SM",4,6232,0.003000747297786612
