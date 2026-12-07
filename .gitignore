@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 *.pkl
 dados/CAGEDMOV202607.txt
+apresentacao/

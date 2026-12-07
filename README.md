@@ -20,11 +20,10 @@ csi605-caged-associacao/
 │   ├─ CAGEDMOV202607.7z                  base COMPLETA original do MTE (55 MB; 466 MB extraída)
 │   ├─ amostra_CAGEDMOV202607_5pct.csv    amostra aleatória simples de 5 % (mesmo formato)
 │   └─ dicionario/                        layout oficial do MTE (.xlsx) + tabelas de códigos usadas
-├─ resultados/
-│   ├─ base_completa/   regras.xlsx, CSVs e gráficos com as 2.076.816 admissões
-│   ├─ amostra/         os mesmos resultados com a amostra de 5 %
-│   └─ validacao.csv    resultado das 4 conferências (validacao.py)
-└─ apresentacao/        slides (.pptx e .pdf) e roteiro do vídeo
+└─ resultados/
+    ├─ base_completa/   regras.xlsx, CSVs e gráficos com as 2.076.816 admissões
+    ├─ amostra/         os mesmos resultados com a amostra de 5 %
+    └─ validacao.csv    resultado das 4 conferências (validacao.py)
 ```
 
 ## Como executar
