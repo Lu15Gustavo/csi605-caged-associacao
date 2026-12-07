@@ -7,7 +7,7 @@ Usamos os microdados de movimentações de **julho/2026** (`CAGEDMOV202607`): 4.
 ## Estrutura
 
 ```
-SAD TPFINAL/
+csi605-caged-associacao/
 ├─ codigo/
 │   ├─ config.py            parâmetros (suporte, confiança, lift...) e dicionários de códigos
 │   ├─ preprocessamento.py  seleção, limpeza (ruído), transformação/normalização, transações
@@ -17,14 +17,14 @@ SAD TPFINAL/
 │   ├─ validacao.py         conferências independentes (força bruta, recálculo, amostra x base)
 │   └─ gerar_amostra.py     gera a amostra aleatória de 5 %
 ├─ dados/
-│   ├─ CAGEDMOV202607.7z                  base original do MTE (55 MB)
+│   ├─ CAGEDMOV202607.7z                  base COMPLETA original do MTE (55 MB; 466 MB extraída)
 │   ├─ amostra_CAGEDMOV202607_5pct.csv    amostra aleatória simples de 5 % (mesmo formato)
-│   └─ dicionario/                        códigos do layout oficial do MTE
+│   └─ dicionario/                        layout oficial do MTE (.xlsx) + tabelas de códigos usadas
 ├─ resultados/
 │   ├─ base_completa/   regras.xlsx, CSVs e gráficos com as 2.076.816 admissões
 │   ├─ amostra/         os mesmos resultados com a amostra de 5 %
-│   └─ validacao.csv
-└─ apresentacao/        slides (.pptx e .pdf)
+│   └─ validacao.csv    resultado das 4 conferências (validacao.py)
+└─ apresentacao/        slides (.pptx e .pdf) e roteiro do vídeo
 ```
 
 ## Como executar
@@ -38,12 +38,14 @@ SAD TPFINAL/
    cd codigo
    python main.py --amostra
    ```
-3. Rodar com a **base completa**: extraia `dados/CAGEDMOV202607.7z` dentro de `dados/` (7-Zip ou o Explorador do Windows 11) para obter `dados/CAGEDMOV202607.txt` (466 MB). Depois:
+3. Rodar com a **base completa** (incluída no repositório como `dados/CAGEDMOV202607.7z`): extraia o arquivo dentro de `dados/` (7-Zip ou o Explorador do Windows 11) para obter `dados/CAGEDMOV202607.txt` (466 MB). Ex.: `7z x dados/CAGEDMOV202607.7z -odados`. Depois:
    ```
    python main.py
    ```
-   O arquivo de texto não está incluído na pasta por causa do tamanho.
-4. Conferência (depois de rodar as duas versões): `python validacao.py`
+   O `.txt` extraído não é versionado (passa do limite de 100 MB do GitHub); o `.7z` é o arquivo original do MTE, sem alterações.
+4. Conferência (depois de rodar as duas versões, precisa do `.txt` extraído): `python validacao.py`
+
+> No Windows, se aparecer erro de codificação ao imprimir, rode antes `set PYTHONIOENCODING=utf-8` (cmd) ou `$env:PYTHONIOENCODING='utf-8'` (PowerShell).
 
 ## Metodologia
 
@@ -65,7 +67,7 @@ SAD TPFINAL/
 
 ## Validação
 
-- Totais da base iguais ao boletim oficial do MTE: 2.262.888 admissões, 2.204.320 desligamentos e salário médio de admissão de R$ 2.419,22 (boletim: R$ 2.419,23).
+- Totais da base iguais ao boletim oficial do MTE: 2.262.888 admissões, 2.204.320 desligamentos e salário médio de admissão de R$ 2.419,22 (boletim: R$ 2.419,23) — recalculados pelo próprio `validacao.py`.
 - O Apriori encontra exatamente os mesmos 558 conjuntos frequentes que uma enumeração por força bruta.
 - As métricas das 178 regras, recalculadas diretamente na base, diferem no máximo 3,6 × 10⁻¹⁵.
 - Na amostra de 5 %, 170 das 178 regras se repetem; a confiança difere em média 0,86 p.p.
