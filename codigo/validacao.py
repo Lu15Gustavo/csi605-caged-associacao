@@ -1,6 +1,8 @@
 """
 Validação independente dos resultados (rodar depois de main.py nas duas bases).
 
+0. Base x boletim oficial: admissões, desligamentos e salário médio de admissão
+   (regra do MTE) calculados no arquivo bruto e comparados com o divulgado pelo MTE.
 1. Completude do Apriori: enumera por FORÇA BRUTA (groupby do pandas em todas as
    combinações de atributos) todos os conjuntos de itens com suporte >= mínimo e
    compara com o que o Apriori encontrou (mesmos conjuntos e mesmas contagens).
@@ -40,7 +42,31 @@ def mascara(base, lado):
     return m
 
 
+def conferir_boletim():
+    """Totais do arquivo bruto x boletim oficial do MTE (divulgado em 28/08/2026)."""
+    bruto = pd.read_csv(C.ARQ_COMPLETO, sep=";", dtype=str, encoding="utf-8",
+                        usecols=["saldomovimentação", "salário", "categoria"])
+    adm = bruto["saldomovimentação"] == "1"
+    desl = bruto["saldomovimentação"] == "-1"
+    sal = P._numero(bruto["salário"])
+    # regra do MTE para o salário médio: 0,3 a 150 SM e sem intermitentes
+    regra = adm & (sal / C.SALARIO_MINIMO).between(C.SAL_MIN_VALIDO, C.SAL_MAX_VALIDO) \
+        & (bruto["categoria"] != "111")
+    media = sal[regra].mean()
+    print(f"[0] Admissões: {adm.sum():,} (boletim {BOLETIM['admissoes']:,}) | "
+          f"desligamentos: {desl.sum():,} (boletim {BOLETIM['desligamentos']:,}) | "
+          f"salário médio de admissão: R$ {media:.2f} (boletim R$ {BOLETIM['salario_medio']:.2f})")
+    return int(adm.sum()), int(desl.sum()), media
+
+
+# números divulgados pelo MTE para julho/2026 (sumário executivo do Novo CAGED)
+BOLETIM = {"admissoes": 2262888, "desligamentos": 2204320, "salario_medio": 2419.23}
+
+
 def main():
+    # 0 -------------------------------------------------------------------
+    adm, desl, media = conferir_boletim()
+
     base = pd.read_pickle(R / "base_completa" / "base_transacoes.pkl")
     n = len(base)
 
@@ -75,10 +101,14 @@ def main():
     print(f"    diferença de confiança: média {100*d_conf.mean():.2f} p.p., máxima {100*d_conf.max():.2f} p.p.")
     print(f"    diferença de suporte:   média {100*d_sup.mean():.3f} p.p., máxima {100*d_sup.max():.3f} p.p.")
     pd.DataFrame({
-        "verificação": ["Apriori = força bruta", "maior erro nas métricas das regras",
+        "verificação": ["admissões (base x boletim MTE)", "desligamentos (base x boletim MTE)",
+                        "salário médio de admissão R$ (base x boletim MTE)",
+                        "Apriori = força bruta", "maior erro nas métricas das regras",
                         "regras em comum base x amostra", "dif. média de confiança (p.p.)",
                         "dif. máxima de confiança (p.p.)"],
-        "resultado": [str(iguais), f"{erro:.2e}", f"{len(m)} de {len(regras)}",
+        "resultado": [f"{adm} x {BOLETIM['admissoes']}", f"{desl} x {BOLETIM['desligamentos']}",
+                      f"{media:.2f} x {BOLETIM['salario_medio']:.2f}",
+                      str(iguais), f"{erro:.2e}", f"{len(m)} de {len(regras)}",
                       f"{100*d_conf.mean():.2f}", f"{100*d_conf.max():.2f}"],
     }).to_csv(R / "validacao.csv", index=False, encoding="utf-8-sig")
 

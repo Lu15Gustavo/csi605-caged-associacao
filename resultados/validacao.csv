@@ -1,4 +1,7 @@
 ﻿verificação,resultado
+admissões (base x boletim MTE),2262888 x 2262888
+desligamentos (base x boletim MTE),2204320 x 2204320
+salário médio de admissão R$ (base x boletim MTE),2419.22 x 2419.23
 Apriori = força bruta,True
 maior erro nas métricas das regras,3.55e-15
 regras em comum base x amostra,170 de 178
